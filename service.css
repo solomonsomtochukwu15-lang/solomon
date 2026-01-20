@@ -1,0 +1,106 @@
+@import url("./global.css");
+
+/*content*/
+#content .container{
+    padding-block: 10px;
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 2fr 1fr;
+}
+
+/*first child*/
+#content .container .item:first-child h2{
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+#content .container .item:first-child .box{
+    background-color: #eee;
+    padding: 20px 30px;
+    margin-bottom: 20px;
+}
+
+#content .container .item:first-child .box h3{
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+#content .container .item:first-child .box p:last-child{
+    color: black;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/*last child*/
+
+#content .container .item:last-child{
+    align-self: self-start;
+    background-color: black;
+    color: #eee;
+    padding: 10px;
+}
+
+#content .container .item:last-child h3{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#content .container .item:last-child form {
+    display: flex;
+    flex-direction: column;
+}
+
+#content .container .item:last-child form input{
+    margin-bottom: 5px;
+}
+
+#content .container .item:last-child form input[type="submit"]{
+    width: fit-content;
+    background-color: var(--orange-colr);
+    color: #eee;
+    padding: 10px 20px;
+    border: 1px solid var(--orange-colr);
+    margin-top: 5px;
+    margin-bottom: 0;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+#content .container .item:last-child form input[type="submit"]:hover{
+    background-color: transparent;
+    border: 1px solid var(--orange-colr);
+    color: var(--orange-colr);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

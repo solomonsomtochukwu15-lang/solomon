@@ -1,0 +1,168 @@
+:root{
+    --orange-colr:#ac0b1e;
+    --black-colr:#081e12;
+    --white-colr:#fff;
+    --green-colr:#0bac50;
+}
+
+.container{
+    width: 90%;
+    max-width: 960px;
+    margin-inline: auto;
+}
+
+/*header*/
+header{
+    background-color: var(--green-colr);
+    color: var(--white-colr);
+    border-bottom: 3px solid var(--orange-colr);
+
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 15vh;
+}
+
+header .container .logo{
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+.header .container .logo .highlight{
+    color: var(--orange-colr);
+}
+
+header > *{
+    flex: 1;
+}
+
+
+header nav ul{
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+}
+
+
+header nav ul li a{
+    color: var(--white-colr);
+    text-transform: uppercase;
+    transition: 0.3s ease-in-out;
+}
+
+header nav ul li a.active{
+    color: var(--orange-colr);
+    font-weight: bold;
+}
+
+header nav ul li a:hover{
+    color: var(--orange-colr);
+    opacity: o.7;
+}
+
+
+
+
+
+
+
+
+
+
+
+header nav ul{
+    display:flex;
+    justify-content:end;
+    gap: 20px;
+}
+
+header nav ul{
+    color: var(--white-colr);
+    text-transform: uppercase;
+    transition: 0.5s ease-in-out;
+}
+
+/*news letter*/
+
+#news-letter{
+    background-color: var(--green-colr);
+    color: var(--white-colr);
+}
+
+#news-letter .container{
+    min-height: 12vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#news-letter .container h2{
+    text-transform: capitalize;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+#news-letter form{
+    display: flex;
+    justify-content: end;
+    gap: 5px;
+}
+
+
+#news-letter .container form input{
+    padding: 8px 15px;
+}
+
+#news-letter .container form input[type="submit"]{
+    background-color: var(--orange-colr);
+    color: var(--white-colr);
+    border: 1px solid var(--white-colr);
+    cursor: pointer;
+    transition: o.3s ease-in-out;
+}
+
+#news-letter .container form input[type="submit"]:hover{
+    background-color: transparent;
+    border: 1px solid var(--black-colr);
+    color: var(--black-colr);
+}
+
+
+footer{
+    background-color: var(--black-colr);
+    color: var(--white-colr);
+}
+
+
+footer p{
+    min-height: 10vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
